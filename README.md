@@ -1,4 +1,12 @@
 # kenianatera
+
+# 👋 ¡Hola, soy Kenia Natera!
+🚀 Administrador de Sistemas TI | Cloud | Data Science | Power BI | Microsoft 365  
+
+![GitHub followers](https://img.shields.io/github/followers/kenianatera?style=social)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)
+![Profile views](https://komarev.com/ghpvc/?username=kenianatera&label=Visitas%20al%20perfil&color=blue)
+
 👋 ¡Hola, soy Kenia Natera!
 
 🚀 Administrador de Sistemas TI | Cloud & Data Enthusiast | Automación & Análisis de Datos
